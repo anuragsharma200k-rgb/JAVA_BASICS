@@ -18,7 +18,7 @@ public class arthmetic{
         System.out.println("Subtraction:"+(a-b));
         System.out.println("MUltiplication:"+(a*b));
         System.out.println("Dividation:"+c);
-        System.out.println("Percentege:"+d);
+        System.out.println("remainder:"+d);
         
 
 
